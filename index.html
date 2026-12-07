@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Jogo educativo do Grupo 6: descubra onde o herbicida atua nas vias metabólicas da planta.">
+  <meta name="theme-color" content="#146c36">
+  <title>Alvos dos herbicidas · Grupo 6</title>
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Ir para o conteúdo</a>
+  <header class="top">
+    <div class="brand">
+      <span class="logo" aria-hidden="true">
+        <svg width="28" height="28" viewBox="0 0 64 64" fill="none">
+          <path d="M32 54c0-16 9-26 22-28-2 16-11 26-22 28z" fill="#d9f5cf"/>
+          <path d="M32 54C32 36 20 24 8 22c2 18 12 30 24 32z" fill="#8fd48a"/>
+          <path d="M32 16v38" stroke="#0c3b22" stroke-width="4" stroke-linecap="round"/>
+        </svg>
+      </span>
+      <div>
+        <p class="eyebrow">Grupo 6</p>
+        <strong>Alvos dos herbicidas</strong>
+      </div>
+    </div>
+    <nav class="nav" aria-label="Seções">
+      <button type="button" data-go="inicio">Início</button>
+      <button type="button" data-go="jogar">Jogar</button>
+      <button type="button" data-go="estudo">Estudo</button>
+      <button type="button" data-go="ranking">Ranking</button>
+      <button type="button" data-go="cartaz">Cartaz</button>
+    </nav>
+    <label class="name-label">Nome
+      <input id="player" maxlength="18" autocomplete="nickname" placeholder="Seu nome">
+    </label>
+    <button type="button" class="icon-btn" id="sound" aria-pressed="false">Som</button>
+  </header>
+  <main id="main" class="wrap" tabindex="-1"></main>
+  <p id="live" class="sr" aria-live="polite"></p>
+  <footer>
+    <div class="wrap">
+      <p>Grupo 6 — Pedro Henrique Teixeira, Renan Martins e Gabriel Luz.</p>
+      <p class="fine">Jogo de estudo baseado no cartaz da equipe. Não substitui orientação agronômica: o uso real de herbicida segue a lei, o rótulo e um responsável técnico.</p>
+      <p>Uso consciente, lavoura sustentável.</p>
+    </div>
+  </footer>
+  <noscript><p class="wrap">Este jogo precisa de JavaScript para sortear as cartas e guardar o ranking neste navegador.</p></noscript>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
