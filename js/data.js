@@ -3,7 +3,7 @@
 export const GROUP = {
   title: "Herbicidas: quando o alvo é uma via metabólica",
   team: "Grupo 6",
-  members: ["Pedro Henrique Teixeira", "Renan Martins", "Gabriel Luz"],
+  members: ["Pedro Henrique Teixeira", "Renan Martins", "Gabriel Luiz"],
   motto: "Uso consciente, lavoura sustentável!",
 };
 
@@ -178,7 +178,7 @@ export const CARDS = [
     kind: "alvo",
     level: 1,
     topic: "carot",
-    prompt: "Quais pigmentos protegem a planta do excesso de luz?",
+    prompt: "Quais pigmentos protegem a planta?",
     answer: "carot",
     explain: "Os carotenoides protegem a clorofila contra luz excessiva. Sem essa proteção, o verde da folha fica vulnerável.",
   },
